@@ -1,0 +1,27 @@
+html {
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    background-color: #212121;
+    color: #FFFFFF;
+    font-family: Inter, sans-serif;
+}
+
+article {
+    border: 1px solid #FFFFFF;
+    border-radius: 1em;
+    padding: 10px 30px;
+    margin: 20px;
+    text-align: justify;
+}
+
+dl {
+   margin: 10px; 
+}
+
+dt {
+    margin: 10px; 
+}

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interview Preps</title>
+  <meta name="description" content="SOAR method interview preparation examples for 2025.">
+  <meta name="author" content="João Victor">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <h1>Interview Preparation - 2025</h1>
+  </header>
+  <main>
+    <section>
+      <h2>Behavioral Interview Questions</h2>
+
+      <article>
+        <h3>Tell me about a time you had to solve a complex problem with limited resources.</h3>
+        
+        <dl>
+          <dt>Situation</dt>
+          <dd>
+            Our team was dealing with a chaotic Git repository where production, homologation,
+            and development branches had evolved independently. This created huge risks for deployments
+            and made it difficult to trace or merge changes.
+          </dd>
+
+          <dt>Obstacle</dt>
+          <dd>
+            We had very limited time and no extra resources — just myself and a few overloaded developers.
+            The main risk was breaking production if we mishandled merges or lost important changes.
+          </dd>
+
+          <dt>Action</dt>
+          <dd>
+            I mapped divergences between branches and created a step-by-step rebase plan. I prioritized
+            high-risk conflicts, documented conflict resolution guidelines, and coached developers on
+            safe Git rebase usage. We scheduled work incrementally and reviewed each step together.
+          </dd>
+
+          <dt>Result</dt>
+          <dd>
+            We restructured the repository without impacting production, unifying the codebase into
+            a single source of truth. This reduced deployment risks and improved delivery speed, as
+            developers spent less time resolving merge issues.
+          </dd>
+        </dl>
+      </article>
+
+      <article>
+        <h3>Describe your biggest professional failure and what you learned from it.</h3>
+        
+        <dl>
+          <dt>Situation</dt>
+          <dd>
+            Recently, I designed an architecture to handle boleto payments, 
+            which will later evolve into Pix transfers and other financial services. 
+            Part of this design included a .NET worker responsible for sending batches of boletos 
+            to a partner API that executes the actual payments.
+          </dd>
+
+          <dt>Obstacle</dt>
+          <dd>
+            The problem happened when I configured this worker to scale horizontally but forgot 
+            to guide the developer to implement idempotency on the partner requests. As a result, 
+            some boletos were attempted more than once. The partner API blocked duplicates, so no
+            money was lost, but this exposed a dangerous risk that could have caused significant financial impact.
+          </dd>
+
+          <dt>Action</dt>
+          <dd>
+           As soon as we identified the issue, I took responsibility and worked with the developer to implement 
+           idempotency in the requests. I also updated our architectural standards to make idempotency a requirement
+           for all financial transactions, and I created a checklist to ensure similar oversights would not happen in future designs.
+          </dd>
+
+          <dt>Result</dt>
+          <dd>
+            The system became safe to scale horizontally without risking duplicate payments. More importantly, 
+            I grew as a technical leader by learning to anticipate edge cases and embed safeguards early in architectures, 
+            especially when dealing with sensitive financial workflows.
+          </dd>
+        </dl>
+      </article>
+
+      <article>
+        <h3>Tell me about a time you led a team through a challenging situation.</h3>
+        
+        <dl>
+          <dt>Situation</dt>
+          <dd>
+            At Vertem, my team was developing a Pix payment service when, after a month of work,
+            a stakeholder introduced major scope changes, including approval authorities, installment payments,
+            and a new partner integration.
+          </dd>
+
+          <dt>Obstacle</dt>
+          <dd>
+            Our initial architecture couldn’t support these new requirements, the team had to pause, 
+            and morale dropped as product kept adding new features.
+          </dd>
+
+          <dt>Action</dt>
+          <dd>
+           I stepped in as the bridge between product and tech, clarified and prioritized requirements,
+           and redesigned the architecture and database model. I guided the developers through the new 
+           approach and kept communication open with stakeholders to manage expectations.
+          </dd>
+
+          <dt>Result</dt>
+          <dd>
+            The team regained clarity and restarted development with a more flexible architecture. 
+            This allowed us to adapt more easily to ongoing changes and reinforced my role as a 
+            leader who can align business needs with technical direction.
+          </dd>
+        </dl>
+      </article>
+
+      <article>
+        <h3>Describe a situation where you had a conflict with a coworker and how you resolved it.</h3>
+        
+        <dl>
+          <dt>Situation</dt>
+          <dd>
+            As a Technical Leader, I often face conflicts with the product team when new requirements 
+            are introduced mid-project, especially in payment services where complexity is high.
+          </dd>
+
+          <dt>Obstacle</dt>
+          <dd>
+            The tension usually comes from balancing their urgency for speed with the technical reality
+            of ensuring feasibility and long-term stability. Delivering bad news, like delays or missed 
+            considerations, sometimes made alignment difficult.
+          </dd>
+
+          <dt>Action</dt>
+          <dd>
+           I started presenting options instead of just saying “no.” For example, I’d show a faster 
+           solution with trade-offs versus a more complete one that required more time. I also worked
+           on explaining risks in simpler terms so business stakeholders could clearly see the impact.
+          </dd>
+
+          <dt>Result</dt>
+          <dd>
+            This approach built more trust and reduced pushback. Even when outcomes weren’t ideal for them,
+            the product team appreciated having transparency and choices, which led to more collaborative decisions.
+          </dd>
+        </dl>
+      </article>
+
+      <article>
+        <h3>Share an example of when you had to adapt to a significant change at work.</h3>
+        
+        <dl>
+          <dt>Situation</dt>
+          <dd>
+            At Vertem, my team and I were developing a Pix payment service. After about a month of work,
+            a stakeholder introduced a major change of scope, which included approval flows, installment payments,
+            and a new type of partner integration.
+          </dd>
+
+          <dt>Obstacle</dt>
+          <dd>
+            The architecture we had designed could no longer support the new requirements. The team had to stop development,
+            and motivation dropped, especially as the product team kept bringing additional feature requests.
+          </dd>
+
+          <dt>Action</dt>
+          <dd>
+            I quickly adapted by rethinking the architecture and designing a new database model that could handle the new 
+            business rules. I guided the development team through these changes, explaining the reasoning behind each 
+            decision to keep them aligned. I also worked closely with the product team to clarify priorities and manage expectations,
+            so we could balance their evolving needs with technical feasibility.
+          </dd>
+
+          <dt>Result</dt>
+          <dd>
+            The team was able to restart development with a more flexible architecture that could absorb future changes more easily.
+            This experience strengthened my adaptability and reinforced the importance of clear communication when priorities 
+            shift suddenly.
+          </dd>
+        </dl>
+      </article>
+
+       <article>
+        <h3>Tell me about a time you exceeded expectations on a project.</h3>
+        
+        <dl>
+          <dt>Situation</dt>
+          <dd>
+          </dd>
+
+          <dt>Obstacle</dt>
+          <dd>
+          </dd>
+
+          <dt>Action</dt>
+          <dd>
+          </dd>
+
+          <dt>Result</dt>
+          <dd>
+          </dd>
+        </dl>
+      </article>
+
+       <article>
+        <h3>Describe a situation where you had to influence someone who didn’t report to you.</h3>
+        
+        <dl>
+          <dt>Situation</dt>
+          <dd>
+          </dd>
+
+          <dt>Obstacle</dt>
+          <dd>
+          </dd>
+
+          <dt>Action</dt>
+          <dd>
+          </dd>
+
+          <dt>Result</dt>
+          <dd>
+          </dd>
+        </dl>
+      </article>
+
+       <article>
+        <h3>Tell me about a time you had to make a decision with incomplete information.</h3>
+        
+        <dl>
+          <dt>Situation</dt>
+          <dd>
+          </dd>
+
+          <dt>Obstacle</dt>
+          <dd>
+          </dd>
+
+          <dt>Action</dt>
+          <dd>
+          </dd>
+
+          <dt>Result</dt>
+          <dd>
+          </dd>
+        </dl>
+      </article>
+
+       <article>
+        <h3>Share an experience where you had to deliver difficult feedback.</h3>
+        
+        <dl>
+          <dt>Situation</dt>
+          <dd>
+          </dd>
+
+          <dt>Obstacle</dt>
+          <dd>
+          </dd>
+
+          <dt>Action</dt>
+          <dd>
+          </dd>
+
+          <dt>Result</dt>
+          <dd>
+          </dd>
+        </dl>
+      </article>
+
+       <article>
+        <h3>Describe a time when you identified and seized a new opportunity.</h3>
+        
+        <dl>
+          <dt>Situation</dt>
+          <dd>
+          </dd>
+
+          <dt>Obstacle</dt>
+          <dd>
+          </dd>
+
+          <dt>Action</dt>
+          <dd>
+          </dd>
+
+          <dt>Result</dt>
+          <dd>
+          </dd>
+        </dl>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
